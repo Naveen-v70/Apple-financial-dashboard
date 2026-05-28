@@ -1,42 +1,57 @@
-# Apple-financial-dashboard
+
+# Apple Financial Performance Dashboard
 Financial performance dashboard built using Power BI and Excel with Apple financial statement data.
-Apple Financial Performance Dashboard
+
 Project Overview
+* Developed an interactive financial dashboard using Power BI and Excel
+* Analyzed Apple Inc.’s financial performance from 2020–2025
+* Created executive-level KPI reporting and trend analysis visuals
 
-This project analyzes Apple Inc.’s financial performance from 2020–2025 using Power BI and Excel.
+## Key Features
+* Revenue trend analysis
+* Profitability analysis
+* Operating cash flow analysis
+* Gross margin and net margin tracking
+* KPI cards for financial reporting
+* Financial insights and trend visualization
 
-The dashboard provides insights into:
+## Tools Used
+* Power BI
+* Microsoft Excel
+* Financial Statement Analysis
 
-Revenue growth
-Profitability trends
-Operating cash flow
-Gross margin and net margin analysis
-Executive KPI reporting
-Tools Used
-Power BI
-Microsoft Excel
-Financial Statement Analysis
-Key Features
-Interactive KPI cards
-Revenue trend analysis
-Profitability comparison
-Operating cash flow tracking
-Margin trend visualization
-Executive-level financial insights
-Dataset Source
+## Dashboard Metrics
+* Total Revenue
+* Net Income
+* Operating Cash Flow
+* Gross Margin %
+* Net Margin %
 
-Financial statement data sourced from Apple annual reports and Macrotrends.
+## Insights Generated
+* Apple revenue reached record highs in 2025
+* Gross margins remained consistently above 43%
+* Net profitability improved after 2023
+* Operating cash flow showed strong long-term growth
 
-Dashboard Preview
+## Files Included
 
-(Add screenshot here)
+* Apple_Financial_Dashboard.pbix
+* Apple_Financial_Dashboard.xlsx
+* Dashboard_Report.pdf
+* Dashboard Screenshot
 
-Project Files
-Apple_Financial_Dashboard.pbix
-Apple_Financial_Dashboard.xlsx
-Dashboard_Report.pdf
-Key Financial Insights
-Apple revenue reached record highs in 2025
-Gross margins remained consistently above 43%
-Net profitability improved steadily after 2023
-Operating cash flow showed strong long-term growth
+## Dataset Source
+* Apple Annual Financial Statements
+* Macrotrends Financial Data
+
+## Skills Demonstrated
+* Financial Analysis
+* KPI Reporting
+* Data Visualization
+* Power BI Dashboard Development
+* Trend Analysis
+* Executive Reporting
+
+## Dashboard Preview
+
+<img width="1436" height="809" alt="Apple financial performance" src="https://github.com/user-attachments/assets/81becdf0-1d0f-46b3-ade0-13f95c6820d7" />
